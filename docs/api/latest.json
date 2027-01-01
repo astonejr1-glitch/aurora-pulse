@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T08:00:01Z",
+  "generated_utc": "2027-01-01T08:30:01Z",
   "source": "NOAA Space Weather Prediction Center (SWPC)",
   "current": {
     "kp": 2.67,
@@ -17,12 +17,12 @@
       "G": 0
     },
     "solar_wind": {
-      "speed_km_s": 561.8,
-      "density_p_cm3": 1.26,
-      "bt_nt": 5.45,
-      "bz_nt": -1.82,
+      "speed_km_s": 568.0,
+      "density_p_cm3": 1.17,
+      "bt_nt": 1.11,
+      "bz_nt": -0.1,
       "bz_orientation": "SLIGHT SOUTH",
-      "time_utc": "2027-01-01T07:55:00"
+      "time_utc": "2027-01-01T08:25:00"
     }
   },
   "drone_gps_risk": {
