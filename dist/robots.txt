@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aurorapulse.pages.dev/sitemap.xml

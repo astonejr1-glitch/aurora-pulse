@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "aurorapulse-noaa-space-weather-api",
+  "title": "Live Aurora, Space Weather & Drone GPS Risk API (NOAA SWPC)",
+  "description": "Clean normalized JSON API wrapping official NOAA SWPC live Kp index, 3-day geomagnetic forecast, real-time solar wind & Bz, drone GPS interference risk, ham radio HF status, and 50-state US aurora visibility.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json"
+}

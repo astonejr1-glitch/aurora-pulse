@@ -1,0 +1,20 @@
+{
+  "title": "AuroraPulse Space Weather Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "states": {
+      "title": "Filter US States (Optional)",
+      "type": "array",
+      "description": "Optional list of 2-letter US state codes (e.g., [\"AK\", \"MT\", \"MI\"]). Leave empty to return all 50 states.",
+      "editor": "stringList",
+      "default": []
+    },
+    "includeForecast": {
+      "title": "Include 3-Day 3-Hour Forecast",
+      "type": "boolean",
+      "description": "Include the 72-hour NOAA Kp forecast array.",
+      "default": true
+    }
+  }
+}
