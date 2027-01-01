@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 AuroraPulse Static SEO Site Generator.
-Writes a complete, zero-JS-framework, Cloudflare Pages / GitHub Pages ready site into ./dist/
-including index.html, 50 programmatic US state aurora pages, api/latest.json, sitemap.xml, robots.txt.
+Writes a complete, zero-JS-framework, GitHub Pages / Cloudflare Pages ready site into ./dist/
+including index.html, 50 programmatic US state aurora pages, privacy.html, api/latest.json, sitemap.xml, robots.txt.
 """
 
 import html
@@ -13,7 +13,10 @@ from core import collect_space_weather
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
-SITE_URL = os.environ.get("AURORA_SITE_URL", "https://aurorapulse.pages.dev").rstrip("/")
+SITE_URL = os.environ.get("AURORA_SITE_URL", "https://astonejr1-glitch.github.io/aurora-pulse").rstrip("/")
+GOOGLE_SITE_VERIFICATION = os.environ.get("GOOGLE_SITE_VERIFICATION", "").strip()
+ADSENSE_CLIENT_ID = os.environ.get("ADSENSE_CLIENT_ID", "").strip()
+APIFY_URL = os.environ.get("AURORA_APIFY_URL", "").strip()
 
 
 BASE_CSS = """
@@ -32,7 +35,10 @@ header{border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:2
 .k-label{font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted)}
 .k-val{font-size:1.9rem;font-weight:800;margin:4px 0}
 .pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:0.05em}
-.ad-slot{border:1px dashed #263650;border-radius:8px;padding:14px;text-align:center;color:#526580;font-size:12px;margin:18px 0}
+.ad-wrap{margin:18px 0;min-height:90px;text-align:center}
+.cta-bar{background:linear-gradient(135deg,#0d1b2e,#10253a);border:1px solid #1f3b5c;border-radius:10px;padding:14px 16px;margin:18px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:13px}
+.btn{display:inline-block;background:var(--accent);color:#04111d;font-weight:700;padding:7px 14px;border-radius:7px;font-size:12.5px}
+.btn:hover{text-decoration:none;opacity:0.92}
 h2{font-size:1.15rem;margin:24px 0 10px;color:#f1f5f9}
 .bars{display:flex;align-items:flex-end;gap:4px;height:120px;padding:10px 6px 4px;background:#09111f;border-radius:8px;overflow-x:auto}
 .bar-col{flex:1;min-width:18px;display:flex;flex-direction:column;align-items:center;gap:4px}
@@ -43,8 +49,57 @@ th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--border)}
 th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:0.06em}
 input.search{width:100%;padding:10px 12px;border-radius:8px;border:1px solid var(--border);background:#09111f;color:var(--text);font-size:14px;margin-bottom:10px}
 .alert-item{border-left:3px solid #f5be36;padding:8px 12px;background:#0c1424;margin-bottom:8px;border-radius:0 6px 6px 0;font-size:13px}
+.faq-q{font-weight:700;color:#f8fafc;margin-top:10px;font-size:14px}
+.faq-a{font-size:13.5px;color:var(--muted);margin-top:3px}
 footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--border);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 """
+
+
+def head_extras(title: str, desc: str, canonical: str, ld_json: dict) -> str:
+    parts = [
+        f'<link rel="canonical" href="{html.escape(canonical)}">',
+        f'<meta property="og:type" content="website">',
+        f'<meta property="og:site_name" content="AuroraPulse">',
+        f'<meta property="og:title" content="{html.escape(title)}">',
+        f'<meta property="og:description" content="{html.escape(desc)}">',
+        f'<meta property="og:url" content="{html.escape(canonical)}">',
+        f'<meta name="twitter:card" content="summary">',
+        f'<meta name="twitter:title" content="{html.escape(title)}">',
+        f'<meta name="twitter:description" content="{html.escape(desc)}">',
+    ]
+    if GOOGLE_SITE_VERIFICATION:
+        parts.append(f'<meta name="google-site-verification" content="{html.escape(GOOGLE_SITE_VERIFICATION)}">')
+    if ADSENSE_CLIENT_ID:
+        parts.append(
+            f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={html.escape(ADSENSE_CLIENT_ID)}" crossorigin="anonymous"></script>'
+        )
+    parts.append(f'<script type="application/ld+json">{json.dumps(ld_json, separators=(",", ":"))}</script>')
+    return "\n".join(parts)
+
+
+def render_ad_unit(slot_name: str) -> str:
+    if not ADSENSE_CLIENT_ID:
+        return ""
+    return (
+        f'<div class="ad-wrap" data-slot="{html.escape(slot_name)}">'
+        f'<ins class="adsbygoogle" style="display:block" data-ad-client="{html.escape(ADSENSE_CLIENT_ID)}" data-ad-format="auto" data-full-width-responsive="true"></ins>'
+        f'<script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>'
+        f'</div>'
+    )
+
+
+def render_api_cta(rel_api_path: str) -> str:
+    if APIFY_URL:
+        btn = f'<a class="btn" href="{html.escape(APIFY_URL)}" rel="noopener" target="_blank">Use Hosted Apify API →</a>'
+    else:
+        btn = f'<a class="btn" href="{html.escape(rel_api_path)}">Open Live JSON Feed →</a>'
+    return (
+        '<div class="cta-bar">'
+        '<div><strong>Building a drone pre-flight check, aurora alert bot, or weather dashboard?</strong>'
+        '<div class="meta">Consume normalized NOAA Kp, solar wind, IMF Bz &amp; 50-state visibility JSON automatically.</div></div>'
+        f'{btn}'
+        '</div>'
+    )
 
 
 def kp_bar_color(kp: float) -> str:
@@ -81,6 +136,45 @@ def build_index(data: dict) -> str:
     ham = data["ham_radio"]
     storm = cur["storm"]
 
+    title = f'Live Aurora Forecast Tonight & Kp Index ({cur["kp"]:.2f}) — AuroraPulse'
+    desc = (
+        f'Live NOAA Kp index ({cur["kp"]:.2f}), 24h peak Kp ({cur["peak_24h_kp"]:.2f}), '
+        f'solar wind speed, 50-state Aurora Borealis visibility forecast, and drone GPS storm risk updated every 30 minutes.'
+    )
+    canonical = f"{SITE_URL}/"
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "name": "AuroraPulse",
+                "url": canonical,
+                "description": desc,
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "What is the live Kp index right now?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": f'The current planetary Kp index from NOAA SWPC is {cur["kp"]:.2f} ({storm["code"]} - {storm["label"]}), with a 24-hour forecast peak of Kp {cur["peak_24h_kp"]:.2f}.',
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Is it safe to fly a GPS drone right now?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": f'Current drone/UAV geomagnetic GPS interference risk is {drone["level"]}: {drone["summary"]}',
+                        },
+                    },
+                ],
+            },
+        ],
+    }
+
     rows_html = []
     for st in data["us_states"]:
         t24 = st["tonight"]
@@ -108,8 +202,9 @@ def build_index(data: dict) -> str:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Live Aurora Forecast Tonight &amp; Kp Index ({cur["kp"]:.2f}) — AuroraPulse</title>
-<meta name="description" content="Live NOAA Kp index ({cur["kp"]:.2f}), 24h peak Kp ({cur["peak_24h_kp"]:.2f}), solar wind speed, 50-state Aurora Borealis visibility forecast, and drone GPS storm risk updated automatically.">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+{head_extras(title, desc, canonical, ld)}
 <style>{BASE_CSS}</style>
 </head>
 <body>
@@ -147,8 +242,7 @@ def build_index(data: dict) -> str:
     </div>
   </div>
 
-  <!-- AdSense / Display Ad Slot (Replace with AdSense script after domain approval) -->
-  <div class="ad-slot">Display Ad Slot — Top Leaderboard</div>
+  {render_ad_unit("top-leaderboard")}
 
   <h2>48-Hour NOAA Kp Index Forecast (3-Hour Blocks, UTC)</h2>
   <div class="card">{render_forecast_bars(data["forecast_3day"])}</div>
@@ -167,9 +261,11 @@ def build_index(data: dict) -> str:
   <h2>Official NOAA Space Weather Warnings &amp; Alerts</h2>
   <div class="card">{alerts_html}</div>
 
+  {render_api_cta("api/latest.json")}
+
   <footer>
     <span>Data source: Official NOAA Space Weather Prediction Center (public domain).</span>
-    <span>Auto-generated static build · <a href="api/latest.json">Download Live JSON</a></span>
+    <span><a href="api/latest.json">Live JSON</a> · <a href="privacy.html">About &amp; Privacy</a></span>
   </footer>
 </div>
 <script>
@@ -193,13 +289,43 @@ def build_state_page(data: dict, st: dict) -> str:
     neighbors = [x for x in data["us_states"] if abs(x["min_kp_horizon"] - st["min_kp_horizon"]) <= 0.5 and x["slug"] != st["slug"]][:8]
     links = " · ".join(f'<a href="{n["slug"]}.html">{html.escape(n["state"])}</a>' for n in neighbors)
 
+    title = f'Aurora Forecast Tonight in {st["state"]} ({st["abbr"]}) — Live Kp {cur["kp"]:.1f} | AuroraPulse'
+    desc = (
+        f'Can you see the Northern Lights in {st["state"]} tonight? Live NOAA Kp is {cur["kp"]:.2f} '
+        f'(24h peak {cur["peak_24h_kp"]:.2f}). {st["state"]} requires Kp {st["min_kp_horizon"]:.1f}+ for horizon views.'
+    )
+    canonical = f'{SITE_URL}/states/{st["slug"]}.html'
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": f'Can you see the Northern Lights in {st["state"]} tonight?',
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": f'Tonight\'s aurora outlook for {st["state"]} is "{t24["status"]}" based on a live NOAA Kp index of {cur["kp"]:.2f} and a 24-hour peak forecast of Kp {cur["peak_24h_kp"]:.2f}.',
+                },
+            },
+            {
+                "@type": "Question",
+                "name": f'What Kp index is needed to see the aurora in {st["state"]}?',
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": f'{st["state"]} typically requires a geomagnetic Kp index of {st["min_kp_horizon"]:.1f}+ to spot auroras low on the northern horizon, and Kp {st["min_kp_overhead"]:.1f}+ for overhead displays.',
+                },
+            },
+        ],
+    }
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aurora Forecast Tonight in {html.escape(st["state"])} ({st["abbr"]}) — Live Kp {cur["kp"]:.1f} | AuroraPulse</title>
-<meta name="description" content="Can you see the Northern Lights in {html.escape(st["state"])} tonight? Live NOAA Kp is {cur["kp"]:.2f} (24h peak {cur["peak_24h_kp"]:.2f}). {html.escape(st["state"])} requires Kp {st["min_kp_horizon"]:.1f}+ for horizon views.">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+{head_extras(title, desc, canonical, ld)}
 <style>{BASE_CSS}</style>
 </head>
 <body>
@@ -232,24 +358,69 @@ def build_state_page(data: dict, st: dict) -> str:
     </div>
   </div>
 
-  <div class="ad-slot">Display Ad Slot — State Forecast Unit</div>
+  {render_ad_unit("state-forecast-unit")}
 
   <h2>48-Hour NOAA Kp Forecast</h2>
   <div class="card">{render_forecast_bars(data["forecast_3day"])}</div>
 
-  <h2>Viewing Tips for {html.escape(st["state"])}</h2>
+  <h2>{html.escape(st["state"])} Northern Lights FAQ &amp; Viewing Tips</h2>
   <div class="card">
-    <p style="font-size:14px;color:var(--muted)">
-      In <strong>{html.escape(st["state"])}</strong>, faint auroral arcs typically appear low on the northern horizon once planetary geomagnetic activity reaches <strong>Kp {st["min_kp_horizon"]:.1f}</strong> or higher, and expand overhead near <strong>Kp {st["min_kp_overhead"]:.1f}</strong>. Best viewing occurs between 10 PM and 2 AM local time away from city light pollution when IMF Bz turns southward (negative nT).
-    </p>
+    <div class="faq-q">Can you see the Northern Lights in {html.escape(st["state"])} tonight?</div>
+    <div class="faq-a">Current outlook: <strong>{html.escape(t24["status"])}</strong> (72-hour outlook: {html.escape(t72["status"])}). Live NOAA planetary Kp is {cur["kp"]:.2f} with a 24-hour peak forecast of Kp {cur["peak_24h_kp"]:.2f}.</div>
+    <div class="faq-q">What Kp index is needed for {html.escape(st["state"])}?</div>
+    <div class="faq-a">In <strong>{html.escape(st["state"])}</strong>, faint auroral arcs typically appear low on the northern horizon at <strong>Kp {st["min_kp_horizon"]:.1f}+</strong> and expand overhead near <strong>Kp {st["min_kp_overhead"]:.1f}+</strong>. Best viewing occurs between 10 PM and 2 AM local time away from city light pollution when IMF Bz turns southward (negative nT).</div>
   </div>
 
   <h2>Nearby &amp; Similar-Latitude States</h2>
   <div class="card" style="font-size:13px">{links}</div>
 
+  {render_api_cta("../api/latest.json")}
+
   <footer>
-    <span>Official NOAA SWPC feed · Auto-refreshed</span>
-    <span><a href="../index.html">Back to Live Dashboard</a></span>
+    <span>Official NOAA SWPC feed · Auto-refreshed every 30 min</span>
+    <span><a href="../index.html">Live Dashboard</a> · <a href="../privacy.html">About &amp; Privacy</a></span>
+  </footer>
+</div>
+</body>
+</html>"""
+
+
+def build_privacy_page(data: dict) -> str:
+    title = "About & Privacy Policy — AuroraPulse"
+    desc = "About AuroraPulse live NOAA space weather telemetry, public-domain data attribution, and privacy policy."
+    canonical = f"{SITE_URL}/privacy.html"
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": canonical}
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(title)}</title>
+<meta name="description" content="{html.escape(desc)}">
+{head_extras(title, desc, canonical, ld)}
+<style>{BASE_CSS}</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="brand"><a href="index.html" style="color:inherit;text-decoration:none">Aurora<span>Pulse</span></a></div>
+      <div class="meta"><a href="index.html">← Back to Live Aurora Dashboard</a></div>
+    </div>
+    <div class="meta">Updated: <strong>{html.escape(data["generated_utc"])}</strong></div>
+  </header>
+
+  <h1 style="font-size:1.5rem;margin-bottom:14px">About AuroraPulse &amp; Privacy Policy</h1>
+  <div class="card" style="font-size:14px;color:var(--muted)">
+    <p style="margin-bottom:12px"><strong>About:</strong> AuroraPulse automatically aggregates public-domain space weather feeds published by the U.S. National Oceanic and Atmospheric Administration Space Weather Prediction Center (NOAA SWPC) every 30 minutes to provide accessible Kp index forecasts, 50-state aurora visibility estimates, drone GPS storm risk levels, and ham radio HF conditions.</p>
+    <p style="margin-bottom:12px"><strong>No Personal Data Collected:</strong> AuroraPulse is a static informational site. We do not require accounts, do not collect or sell personal information, and do not store user location data.</p>
+    <p style="margin-bottom:12px"><strong>Third-Party Advertising &amp; Hosting:</strong> Static pages are served via GitHub Pages. When third-party advertising networks (such as Google AdSense) are enabled, those partners may use cookies to serve relevant ads; visitors can manage ad personalization through Google Ad Settings.</p>
+    <p><strong>Disclaimer:</strong> Space weather forecasts are informational only. Drone pilots, aviators, and radio operators should verify official NOAA and FAA advisories prior to operations.</p>
+  </div>
+
+  <footer>
+    <span>Official NOAA SWPC public-domain telemetry</span>
+    <span><a href="index.html">Back to Live Dashboard</a></span>
   </footer>
 </div>
 </body>
@@ -263,8 +434,9 @@ def main():
 
     (DIST / "api" / "latest.json").write_text(json.dumps(data, indent=2))
     (DIST / "index.html").write_text(build_index(data))
+    (DIST / "privacy.html").write_text(build_privacy_page(data))
 
-    urls = [f"{SITE_URL}/"]
+    urls = [f"{SITE_URL}/", f"{SITE_URL}/privacy.html"]
     for st in data["us_states"]:
         p = DIST / "states" / f"{st['slug']}.html"
         p.write_text(build_state_page(data, st))
@@ -277,7 +449,7 @@ def main():
     (DIST / "sitemap.xml").write_text(sitemap)
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 
-    print(f"Built AuroraPulse static site in {DIST}: index.html + {len(data['us_states'])} state pages + api/latest.json")
+    print(f"Built AuroraPulse static site in {DIST}: index.html + {len(data['us_states'])} state pages + privacy.html + api/latest.json")
 
 
 if __name__ == "__main__":
