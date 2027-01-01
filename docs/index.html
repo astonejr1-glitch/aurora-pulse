@@ -4,7 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Live Aurora Forecast Tonight &amp; Kp Index (2.67) — AuroraPulse</title>
-<meta name="description" content="Live NOAA Kp index (2.67), 24h peak Kp (4.33), solar wind speed, 50-state Aurora Borealis visibility forecast, and drone GPS storm risk updated automatically.">
+<meta name="description" content="Live NOAA Kp index (2.67), 24h peak Kp (4.33), solar wind speed, 50-state Aurora Borealis visibility forecast, and drone GPS storm risk updated every 30 minutes.">
+<link rel="canonical" href="https://astonejr1-glitch.github.io/aurora-pulse/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AuroraPulse">
+<meta property="og:title" content="Live Aurora Forecast Tonight &amp; Kp Index (2.67) — AuroraPulse">
+<meta property="og:description" content="Live NOAA Kp index (2.67), 24h peak Kp (4.33), solar wind speed, 50-state Aurora Borealis visibility forecast, and drone GPS storm risk updated every 30 minutes.">
+<meta property="og:url" content="https://astonejr1-glitch.github.io/aurora-pulse/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Live Aurora Forecast Tonight &amp; Kp Index (2.67) — AuroraPulse">
+<meta name="twitter:description" content="Live NOAA Kp index (2.67), 24h peak Kp (4.33), solar wind speed, 50-state Aurora Borealis visibility forecast, and drone GPS storm risk updated every 30 minutes.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"AuroraPulse","url":"https://astonejr1-glitch.github.io/aurora-pulse/","description":"Live NOAA Kp index (2.67), 24h peak Kp (4.33), solar wind speed, 50-state Aurora Borealis visibility forecast, and drone GPS storm risk updated every 30 minutes."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the live Kp index right now?","acceptedAnswer":{"@type":"Answer","text":"The current planetary Kp index from NOAA SWPC is 2.67 (QUIET - Quiet / Unsettled), with a 24-hour forecast peak of Kp 4.33."}},{"@type":"Question","name":"Is it safe to fly a GPS drone right now?","acceptedAnswer":{"@type":"Answer","text":"Current drone/UAV geomagnetic GPS interference risk is MODERATE: Active geomagnetic field. Generally safe to fly with normal pre-flight satellite count checks."}}]}]}</script>
 <style>
 :root{--bg:#060b14;--card:#0e1726;--border:#1e2d45;--text:#e6edf7;--muted:#94a3b8;--accent:#38bdf8;--green:#4ade80}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -21,7 +31,10 @@ header{border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:2
 .k-label{font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted)}
 .k-val{font-size:1.9rem;font-weight:800;margin:4px 0}
 .pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:0.05em}
-.ad-slot{border:1px dashed #263650;border-radius:8px;padding:14px;text-align:center;color:#526580;font-size:12px;margin:18px 0}
+.ad-wrap{margin:18px 0;min-height:90px;text-align:center}
+.cta-bar{background:linear-gradient(135deg,#0d1b2e,#10253a);border:1px solid #1f3b5c;border-radius:10px;padding:14px 16px;margin:18px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:13px}
+.btn{display:inline-block;background:var(--accent);color:#04111d;font-weight:700;padding:7px 14px;border-radius:7px;font-size:12.5px}
+.btn:hover{text-decoration:none;opacity:0.92}
 h2{font-size:1.15rem;margin:24px 0 10px;color:#f1f5f9}
 .bars{display:flex;align-items:flex-end;gap:4px;height:120px;padding:10px 6px 4px;background:#09111f;border-radius:8px;overflow-x:auto}
 .bar-col{flex:1;min-width:18px;display:flex;flex-direction:column;align-items:center;gap:4px}
@@ -32,6 +45,8 @@ th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--border)}
 th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:0.06em}
 input.search{width:100%;padding:10px 12px;border-radius:8px;border:1px solid var(--border);background:#09111f;color:var(--text);font-size:14px;margin-bottom:10px}
 .alert-item{border-left:3px solid #f5be36;padding:8px 12px;background:#0c1424;margin-bottom:8px;border-radius:0 6px 6px 0;font-size:13px}
+.faq-q{font-weight:700;color:#f8fafc;margin-top:10px;font-size:14px}
+.faq-a{font-size:13.5px;color:var(--muted);margin-top:3px}
 footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--border);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </style>
 </head>
@@ -42,7 +57,7 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--border);font-
       <div class="brand">Aurora<span>Pulse</span></div>
       <div class="meta">Live NOAA SWPC Aurora Forecast, Solar Wind &amp; Drone GPS Risk</div>
     </div>
-    <div class="meta">Updated: <strong>2027-01-01T07:00:02Z</strong> · <a href="api/latest.json">JSON API</a></div>
+    <div class="meta">Updated: <strong>2027-01-01T07:00:28Z</strong> · <a href="api/latest.json">JSON API</a></div>
   </header>
 
   <div class="grid">
@@ -70,8 +85,7 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--border);font-
     </div>
   </div>
 
-  <!-- AdSense / Display Ad Slot (Replace with AdSense script after domain approval) -->
-  <div class="ad-slot">Display Ad Slot — Top Leaderboard</div>
+  
 
   <h2>48-Hour NOAA Kp Index Forecast (3-Hour Blocks, UTC)</h2>
   <div class="card"><div class="bars"><div class="bar-col" title="2027-01-01T06:00:00 UTC: Kp 4.33"><div style="font-size:10px;color:#38bdf8;font-weight:700">4.3</div><div class="bar" style="height:48px;background:#38bdf8"></div><div class="bar-lbl">01-01 06</div></div><div class="bar-col" title="2027-01-01T09:00:00 UTC: Kp 3.67"><div style="font-size:10px;color:#475569;font-weight:700">3.7</div><div class="bar" style="height:40px;background:#475569"></div><div class="bar-lbl">01-01 09</div></div><div class="bar-col" title="2027-01-01T12:00:00 UTC: Kp 2.33"><div style="font-size:10px;color:#475569;font-weight:700">2.3</div><div class="bar" style="height:25px;background:#475569"></div><div class="bar-lbl">01-01 12</div></div><div class="bar-col" title="2027-01-01T15:00:00 UTC: Kp 2.33"><div style="font-size:10px;color:#475569;font-weight:700">2.3</div><div class="bar" style="height:25px;background:#475569"></div><div class="bar-lbl">01-01 15</div></div><div class="bar-col" title="2027-01-01T18:00:00 UTC: Kp 2.0"><div style="font-size:10px;color:#475569;font-weight:700">2.0</div><div class="bar" style="height:22px;background:#475569"></div><div class="bar-lbl">01-01 18</div></div><div class="bar-col" title="2027-01-01T21:00:00 UTC: Kp 2.33"><div style="font-size:10px;color:#475569;font-weight:700">2.3</div><div class="bar" style="height:25px;background:#475569"></div><div class="bar-lbl">01-01 21</div></div><div class="bar-col" title="2027-01-02T00:00:00 UTC: Kp 3.33"><div style="font-size:10px;color:#475569;font-weight:700">3.3</div><div class="bar" style="height:37px;background:#475569"></div><div class="bar-lbl">01-02 00</div></div><div class="bar-col" title="2027-01-02T03:00:00 UTC: Kp 2.67"><div style="font-size:10px;color:#475569;font-weight:700">2.7</div><div class="bar" style="height:29px;background:#475569"></div><div class="bar-lbl">01-02 03</div></div><div class="bar-col" title="2027-01-02T06:00:00 UTC: Kp 2.33"><div style="font-size:10px;color:#475569;font-weight:700">2.3</div><div class="bar" style="height:25px;background:#475569"></div><div class="bar-lbl">01-02 06</div></div><div class="bar-col" title="2027-01-02T09:00:00 UTC: Kp 1.67"><div style="font-size:10px;color:#475569;font-weight:700">1.7</div><div class="bar" style="height:18px;background:#475569"></div><div class="bar-lbl">01-02 09</div></div><div class="bar-col" title="2027-01-02T12:00:00 UTC: Kp 2.33"><div style="font-size:10px;color:#475569;font-weight:700">2.3</div><div class="bar" style="height:25px;background:#475569"></div><div class="bar-lbl">01-02 12</div></div><div class="bar-col" title="2027-01-02T15:00:00 UTC: Kp 2.33"><div style="font-size:10px;color:#475569;font-weight:700">2.3</div><div class="bar" style="height:25px;background:#475569"></div><div class="bar-lbl">01-02 15</div></div><div class="bar-col" title="2027-01-02T18:00:00 UTC: Kp 2.0"><div style="font-size:10px;color:#475569;font-weight:700">2.0</div><div class="bar" style="height:22px;background:#475569"></div><div class="bar-lbl">01-02 18</div></div><div class="bar-col" title="2027-01-02T21:00:00 UTC: Kp 2.0"><div style="font-size:10px;color:#475569;font-weight:700">2.0</div><div class="bar" style="height:22px;background:#475569"></div><div class="bar-lbl">01-02 21</div></div><div class="bar-col" title="2027-01-03T00:00:00 UTC: Kp 2.0"><div style="font-size:10px;color:#475569;font-weight:700">2.0</div><div class="bar" style="height:22px;background:#475569"></div><div class="bar-lbl">01-03 00</div></div><div class="bar-col" title="2027-01-03T03:00:00 UTC: Kp 2.0"><div style="font-size:10px;color:#475569;font-weight:700">2.0</div><div class="bar" style="height:22px;background:#475569"></div><div class="bar-lbl">01-03 03</div></div></div></div>
@@ -90,9 +104,11 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--border);font-
   <h2>Official NOAA Space Weather Warnings &amp; Alerts</h2>
   <div class="card"><div class="alert-item"><strong>CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu</strong><div class="meta">2027-01-01 05:01:35.243 UTC · EF3A</div></div><div class="alert-item"><strong>EXTENDED WARNING: Geomagnetic K-index of 4 expected</strong><div class="meta">2026-12-31 23:06:57.070 UTC · K04W</div></div><div class="alert-item"><strong>ALERT: Geomagnetic K-index of 4</strong><div class="meta">2026-12-31 18:07:10.077 UTC · K04A</div></div><div class="alert-item"><strong>EXTENDED WARNING: Geomagnetic K-index of 4 expected</strong><div class="meta">2026-12-31 16:51:24.240 UTC · K04W</div></div><div class="alert-item"><strong>EXTENDED WARNING: Geomagnetic K-index of 4 expected</strong><div class="meta">2026-12-31 12:03:44.800 UTC · K04W</div></div><div class="alert-item"><strong>CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu</strong><div class="meta">2026-12-31 12:00:15.473 UTC · EF3A</div></div></div>
 
+  <div class="cta-bar"><div><strong>Building a drone pre-flight check, aurora alert bot, or weather dashboard?</strong><div class="meta">Consume normalized NOAA Kp, solar wind, IMF Bz &amp; 50-state visibility JSON automatically.</div></div><a class="btn" href="api/latest.json">Open Live JSON Feed →</a></div>
+
   <footer>
     <span>Data source: Official NOAA Space Weather Prediction Center (public domain).</span>
-    <span>Auto-generated static build · <a href="api/latest.json">Download Live JSON</a></span>
+    <span><a href="api/latest.json">Live JSON</a> · <a href="privacy.html">About &amp; Privacy</a></span>
   </footer>
 </div>
 <script>
