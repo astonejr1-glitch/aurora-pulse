@@ -1,0 +1,1166 @@
+{
+  "generated_utc": "2027-01-01T06:52:59Z",
+  "source": "NOAA Space Weather Prediction Center (SWPC)",
+  "current": {
+    "kp": 2.67,
+    "kp_time_utc": "2027-01-01T03:00:00",
+    "storm": {
+      "code": "QUIET",
+      "label": "Quiet / Unsettled",
+      "color": "#94a3b8"
+    },
+    "peak_24h_kp": 4.33,
+    "peak_72h_kp": 4.33,
+    "scales": {
+      "R": 0,
+      "S": 0,
+      "G": 0
+    },
+    "solar_wind": {
+      "speed_km_s": 618.0,
+      "density_p_cm3": 1.54,
+      "bt_nt": 5.97,
+      "bz_nt": 3.56,
+      "bz_orientation": "NORTHWARD (Quiet)",
+      "time_utc": "2027-01-01T06:48:00"
+    }
+  },
+  "drone_gps_risk": {
+    "level": "MODERATE",
+    "color": "#f5be36",
+    "summary": "Active geomagnetic field. Generally safe to fly with normal pre-flight satellite count checks."
+  },
+  "ham_radio": {
+    "summary": "GOOD (Balanced Mid-Band HF 20m/17m)",
+    "f107_flux": 112.0,
+    "radio_blackout_scale": "R0"
+  },
+  "forecast_3day": [
+    {
+      "time_tag": "2027-01-01T06:00:00",
+      "kp": 4.33,
+      "observed": "estimated",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-01T09:00:00",
+      "kp": 3.67,
+      "observed": "estimated",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-01T12:00:00",
+      "kp": 2.33,
+      "observed": "estimated",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-01T15:00:00",
+      "kp": 2.33,
+      "observed": "estimated",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-01T18:00:00",
+      "kp": 2.0,
+      "observed": "estimated",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-01T21:00:00",
+      "kp": 2.33,
+      "observed": "estimated",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-02T00:00:00",
+      "kp": 3.33,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-02T03:00:00",
+      "kp": 2.67,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-02T06:00:00",
+      "kp": 2.33,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-02T09:00:00",
+      "kp": 1.67,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-02T12:00:00",
+      "kp": 2.33,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-02T15:00:00",
+      "kp": 2.33,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-02T18:00:00",
+      "kp": 2.0,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-02T21:00:00",
+      "kp": 2.0,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-03T00:00:00",
+      "kp": 2.0,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-03T03:00:00",
+      "kp": 2.0,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-03T06:00:00",
+      "kp": 2.0,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-03T09:00:00",
+      "kp": 2.0,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-03T12:00:00",
+      "kp": 2.0,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-03T15:00:00",
+      "kp": 2.0,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-03T18:00:00",
+      "kp": 2.0,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-03T21:00:00",
+      "kp": 3.33,
+      "observed": "predicted",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-04T00:00:00",
+      "kp": 2.33,
+      "observed": "predicted",
+      "noaa_scale": null
+    }
+  ],
+  "recent_observed_kp": [
+    {
+      "time_tag": "2026-12-30T06:00:00",
+      "kp": 3.33,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-30T09:00:00",
+      "kp": 4.0,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-30T12:00:00",
+      "kp": 3.0,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-30T15:00:00",
+      "kp": 3.67,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-30T18:00:00",
+      "kp": 3.33,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-30T21:00:00",
+      "kp": 2.67,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-31T00:00:00",
+      "kp": 3.33,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-31T03:00:00",
+      "kp": 3.33,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-31T06:00:00",
+      "kp": 2.33,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-31T09:00:00",
+      "kp": 3.67,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-31T12:00:00",
+      "kp": 2.67,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-31T15:00:00",
+      "kp": 3.67,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-31T18:00:00",
+      "kp": 3.0,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2026-12-31T21:00:00",
+      "kp": 2.33,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-01T00:00:00",
+      "kp": 2.67,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-01T03:00:00",
+      "kp": 2.67,
+      "observed": "observed",
+      "noaa_scale": null
+    }
+  ],
+  "alerts": [
+    {
+      "product_id": "EF3A",
+      "issued_utc": "2027-01-01 05:01:35.243",
+      "headline": "CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu",
+      "message": "Space Weather Message Code: ALTEF3\nSerial Number: 3798\nIssue Time: 2027 Jan 01 0501 UTC\n\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3797\nBegin Time: 2026 Dec 30 1700 UTC\n\nYesterday Maximum 2MeV Flux: 5431 pfu\nMax time: 2026 Dec 31 1610 UTC"
+    },
+    {
+      "product_id": "K04W",
+      "issued_utc": "2026-12-31 23:06:57.070",
+      "headline": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
+      "message": "Space Weather Message Code: WARK04\nSerial Number: 5481\nIssue Time: 2026 Dec 31 2306 UTC\n\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5480\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2027 Jan 01 1200 UTC\nWarning Condition: Persistence\n\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
+    },
+    {
+      "product_id": "K04A",
+      "issued_utc": "2026-12-31 18:07:10.077",
+      "headline": "ALERT: Geomagnetic K-index of 4",
+      "message": "Space Weather Message Code: ALTK04\nSerial Number: 2706\nIssue Time: 2026 Dec 31 1807 UTC\n\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 31 1759 UTC\nSynoptic Period: 1500-1800\nActive Warning: YES\nComment: \n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
+    },
+    {
+      "product_id": "K04W",
+      "issued_utc": "2026-12-31 16:51:24.240",
+      "headline": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
+      "message": "Space Weather Message Code: WARK04\nSerial Number: 5480\nIssue Time: 2026 Dec 31 1651 UTC\n\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5479\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 2359 UTC\nWarning Condition: Persistence\n\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
+    },
+    {
+      "product_id": "K04W",
+      "issued_utc": "2026-12-31 12:03:44.800",
+      "headline": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
+      "message": "Space Weather Message Code: WARK04\nSerial Number: 5479\nIssue Time: 2026 Dec 31 1203 UTC\n\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5478\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 1800 UTC\nWarning Condition: Persistence\n\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
+    },
+    {
+      "product_id": "EF3A",
+      "issued_utc": "2026-12-31 12:00:15.473",
+      "headline": "CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu",
+      "message": "Space Weather Message Code: ALTEF3\nSerial Number: 3797\nIssue Time: 2026 Dec 31 1200 UTC\n\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3796\nBegin Time: 2026 Dec 30 1700 UTC\n\nYesterday Maximum 2MeV Flux: 1184 pfu\nMax time: 2026 Dec 30 1850 UTC"
+    }
+  ],
+  "us_states": [
+    {
+      "state": "Alaska",
+      "slug": "alaska",
+      "abbr": "AK",
+      "min_kp_horizon": 1.0,
+      "min_kp_overhead": 2.0,
+      "tonight": {
+        "status": "LIKELY OVERHEAD",
+        "tier": "high",
+        "color": "#4ade80"
+      },
+      "next_72h": {
+        "status": "LIKELY OVERHEAD",
+        "tier": "high",
+        "color": "#4ade80"
+      }
+    },
+    {
+      "state": "Montana",
+      "slug": "montana",
+      "abbr": "MT",
+      "min_kp_horizon": 4.0,
+      "min_kp_overhead": 5.5,
+      "tonight": {
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
+      },
+      "next_72h": {
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "state": "North Dakota",
+      "slug": "north-dakota",
+      "abbr": "ND",
+      "min_kp_horizon": 4.0,
+      "min_kp_overhead": 5.5,
+      "tonight": {
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
+      },
+      "next_72h": {
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "state": "Minnesota",
+      "slug": "minnesota",
+      "abbr": "MN",
+      "min_kp_horizon": 4.0,
+      "min_kp_overhead": 5.5,
+      "tonight": {
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
+      },
+      "next_72h": {
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
+      }
+    },
+    {
+      "state": "Washington",
+      "slug": "washington",
+      "abbr": "WA",
+      "min_kp_horizon": 4.5,
+      "min_kp_overhead": 6.0,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "Idaho",
+      "slug": "idaho",
+      "abbr": "ID",
+      "min_kp_horizon": 4.5,
+      "min_kp_overhead": 6.0,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "Wisconsin",
+      "slug": "wisconsin",
+      "abbr": "WI",
+      "min_kp_horizon": 4.5,
+      "min_kp_overhead": 6.0,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "Michigan",
+      "slug": "michigan",
+      "abbr": "MI",
+      "min_kp_horizon": 4.5,
+      "min_kp_overhead": 6.0,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "Maine",
+      "slug": "maine",
+      "abbr": "ME",
+      "min_kp_horizon": 4.5,
+      "min_kp_overhead": 6.0,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "South Dakota",
+      "slug": "south-dakota",
+      "abbr": "SD",
+      "min_kp_horizon": 5.0,
+      "min_kp_overhead": 6.5,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "Wyoming",
+      "slug": "wyoming",
+      "abbr": "WY",
+      "min_kp_horizon": 5.0,
+      "min_kp_overhead": 6.5,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "Vermont",
+      "slug": "vermont",
+      "abbr": "VT",
+      "min_kp_horizon": 5.0,
+      "min_kp_overhead": 6.5,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "New Hampshire",
+      "slug": "new-hampshire",
+      "abbr": "NH",
+      "min_kp_horizon": 5.0,
+      "min_kp_overhead": 6.5,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "New York",
+      "slug": "new-york",
+      "abbr": "NY",
+      "min_kp_horizon": 5.0,
+      "min_kp_overhead": 6.5,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "Oregon",
+      "slug": "oregon",
+      "abbr": "OR",
+      "min_kp_horizon": 5.0,
+      "min_kp_overhead": 6.5,
+      "tonight": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      },
+      "next_72h": {
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
+      }
+    },
+    {
+      "state": "Iowa",
+      "slug": "iowa",
+      "abbr": "IA",
+      "min_kp_horizon": 5.5,
+      "min_kp_overhead": 7.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Nebraska",
+      "slug": "nebraska",
+      "abbr": "NE",
+      "min_kp_horizon": 5.5,
+      "min_kp_overhead": 7.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Illinois",
+      "slug": "illinois",
+      "abbr": "IL",
+      "min_kp_horizon": 5.5,
+      "min_kp_overhead": 7.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Indiana",
+      "slug": "indiana",
+      "abbr": "IN",
+      "min_kp_horizon": 5.5,
+      "min_kp_overhead": 7.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Ohio",
+      "slug": "ohio",
+      "abbr": "OH",
+      "min_kp_horizon": 5.5,
+      "min_kp_overhead": 7.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Pennsylvania",
+      "slug": "pennsylvania",
+      "abbr": "PA",
+      "min_kp_horizon": 5.5,
+      "min_kp_overhead": 7.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Massachusetts",
+      "slug": "massachusetts",
+      "abbr": "MA",
+      "min_kp_horizon": 5.5,
+      "min_kp_overhead": 7.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Connecticut",
+      "slug": "connecticut",
+      "abbr": "CT",
+      "min_kp_horizon": 5.5,
+      "min_kp_overhead": 7.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Rhode Island",
+      "slug": "rhode-island",
+      "abbr": "RI",
+      "min_kp_horizon": 5.5,
+      "min_kp_overhead": 7.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "New Jersey",
+      "slug": "new-jersey",
+      "abbr": "NJ",
+      "min_kp_horizon": 6.0,
+      "min_kp_overhead": 7.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Colorado",
+      "slug": "colorado",
+      "abbr": "CO",
+      "min_kp_horizon": 6.0,
+      "min_kp_overhead": 7.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Utah",
+      "slug": "utah",
+      "abbr": "UT",
+      "min_kp_horizon": 6.0,
+      "min_kp_overhead": 7.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Nevada",
+      "slug": "nevada",
+      "abbr": "NV",
+      "min_kp_horizon": 6.0,
+      "min_kp_overhead": 7.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Kansas",
+      "slug": "kansas",
+      "abbr": "KS",
+      "min_kp_horizon": 6.0,
+      "min_kp_overhead": 7.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Missouri",
+      "slug": "missouri",
+      "abbr": "MO",
+      "min_kp_horizon": 6.0,
+      "min_kp_overhead": 7.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Kentucky",
+      "slug": "kentucky",
+      "abbr": "KY",
+      "min_kp_horizon": 6.5,
+      "min_kp_overhead": 8.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "West Virginia",
+      "slug": "west-virginia",
+      "abbr": "WV",
+      "min_kp_horizon": 6.5,
+      "min_kp_overhead": 8.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Virginia",
+      "slug": "virginia",
+      "abbr": "VA",
+      "min_kp_horizon": 6.5,
+      "min_kp_overhead": 8.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Maryland",
+      "slug": "maryland",
+      "abbr": "MD",
+      "min_kp_horizon": 6.5,
+      "min_kp_overhead": 8.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Delaware",
+      "slug": "delaware",
+      "abbr": "DE",
+      "min_kp_horizon": 6.5,
+      "min_kp_overhead": 8.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "California",
+      "slug": "california",
+      "abbr": "CA",
+      "min_kp_horizon": 6.5,
+      "min_kp_overhead": 8.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Tennessee",
+      "slug": "tennessee",
+      "abbr": "TN",
+      "min_kp_horizon": 7.0,
+      "min_kp_overhead": 8.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "North Carolina",
+      "slug": "north-carolina",
+      "abbr": "NC",
+      "min_kp_horizon": 7.0,
+      "min_kp_overhead": 8.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Arkansas",
+      "slug": "arkansas",
+      "abbr": "AR",
+      "min_kp_horizon": 7.0,
+      "min_kp_overhead": 8.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Oklahoma",
+      "slug": "oklahoma",
+      "abbr": "OK",
+      "min_kp_horizon": 7.0,
+      "min_kp_overhead": 8.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "New Mexico",
+      "slug": "new-mexico",
+      "abbr": "NM",
+      "min_kp_horizon": 7.0,
+      "min_kp_overhead": 8.5,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Arizona",
+      "slug": "arizona",
+      "abbr": "AZ",
+      "min_kp_horizon": 7.5,
+      "min_kp_overhead": 9.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "South Carolina",
+      "slug": "south-carolina",
+      "abbr": "SC",
+      "min_kp_horizon": 7.5,
+      "min_kp_overhead": 9.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Georgia",
+      "slug": "georgia",
+      "abbr": "GA",
+      "min_kp_horizon": 7.5,
+      "min_kp_overhead": 9.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Alabama",
+      "slug": "alabama",
+      "abbr": "AL",
+      "min_kp_horizon": 7.5,
+      "min_kp_overhead": 9.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Mississippi",
+      "slug": "mississippi",
+      "abbr": "MS",
+      "min_kp_horizon": 7.5,
+      "min_kp_overhead": 9.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Louisiana",
+      "slug": "louisiana",
+      "abbr": "LA",
+      "min_kp_horizon": 8.0,
+      "min_kp_overhead": 9.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Texas",
+      "slug": "texas",
+      "abbr": "TX",
+      "min_kp_horizon": 8.0,
+      "min_kp_overhead": 9.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Florida",
+      "slug": "florida",
+      "abbr": "FL",
+      "min_kp_horizon": 8.5,
+      "min_kp_overhead": 9.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    },
+    {
+      "state": "Hawaii",
+      "slug": "hawaii",
+      "abbr": "HI",
+      "min_kp_horizon": 9.0,
+      "min_kp_overhead": 9.0,
+      "tonight": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      },
+      "next_72h": {
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
+      }
+    }
+  ]
+}
