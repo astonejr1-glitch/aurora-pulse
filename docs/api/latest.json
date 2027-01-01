@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T10:00:01Z",
+  "generated_utc": "2027-01-01T10:30:01Z",
   "source": "NOAA Space Weather Prediction Center (SWPC)",
   "current": {
     "kp": 2.67,
@@ -9,26 +9,26 @@
       "label": "Quiet / Unsettled",
       "color": "#94a3b8"
     },
-    "peak_24h_kp": 3.67,
-    "peak_72h_kp": 3.67,
+    "peak_24h_kp": 4.67,
+    "peak_72h_kp": 4.67,
     "scales": {
       "R": 0,
       "S": 0,
       "G": 0
     },
     "solar_wind": {
-      "speed_km_s": 562.9,
-      "density_p_cm3": 1.28,
-      "bt_nt": 4.95,
-      "bz_nt": 1.29,
+      "speed_km_s": 596.8,
+      "density_p_cm3": 1.63,
+      "bt_nt": 5.26,
+      "bz_nt": 4.32,
       "bz_orientation": "NORTHWARD (Quiet)",
-      "time_utc": "2027-01-01T09:55:00"
+      "time_utc": "2027-01-01T10:26:00"
     }
   },
   "drone_gps_risk": {
-    "level": "LOW",
-    "color": "#4ade80",
-    "summary": "Calm space weather. Optimal GPS satellite lock and compass stability for UAV/drone operations."
+    "level": "MODERATE",
+    "color": "#f5be36",
+    "summary": "Active geomagnetic field. Generally safe to fly with normal pre-flight satellite count checks."
   },
   "ham_radio": {
     "summary": "GOOD (Balanced Mid-Band HF 20m/17m)",
@@ -50,21 +50,21 @@
     },
     {
       "time_tag": "2027-01-01T15:00:00",
-      "kp": 2.33,
+      "kp": 2.67,
       "observed": "estimated",
       "noaa_scale": null
     },
     {
       "time_tag": "2027-01-01T18:00:00",
-      "kp": 2.0,
+      "kp": 3.67,
       "observed": "estimated",
       "noaa_scale": null
     },
     {
       "time_tag": "2027-01-01T21:00:00",
-      "kp": 2.33,
+      "kp": 4.67,
       "observed": "estimated",
-      "noaa_scale": null
+      "noaa_scale": "G1"
     },
     {
       "time_tag": "2027-01-02T00:00:00",
@@ -330,14 +330,14 @@
       "min_kp_horizon": 4.0,
       "min_kp_overhead": 5.5,
       "tonight": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       },
       "next_72h": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       }
     },
     {
@@ -347,14 +347,14 @@
       "min_kp_horizon": 4.0,
       "min_kp_overhead": 5.5,
       "tonight": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       },
       "next_72h": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       }
     },
     {
@@ -364,14 +364,14 @@
       "min_kp_horizon": 4.0,
       "min_kp_overhead": 5.5,
       "tonight": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       },
       "next_72h": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       }
     },
     {
@@ -381,14 +381,14 @@
       "min_kp_horizon": 4.5,
       "min_kp_overhead": 6.0,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       }
     },
     {
@@ -398,14 +398,14 @@
       "min_kp_horizon": 4.5,
       "min_kp_overhead": 6.0,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       }
     },
     {
@@ -415,14 +415,14 @@
       "min_kp_horizon": 4.5,
       "min_kp_overhead": 6.0,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       }
     },
     {
@@ -432,14 +432,14 @@
       "min_kp_horizon": 4.5,
       "min_kp_overhead": 6.0,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       }
     },
     {
@@ -449,14 +449,14 @@
       "min_kp_horizon": 4.5,
       "min_kp_overhead": 6.0,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "VISIBLE ON NORTH HORIZON",
+        "tier": "medium",
+        "color": "#38bdf8"
       }
     },
     {
@@ -466,14 +466,14 @@
       "min_kp_horizon": 5.0,
       "min_kp_overhead": 6.5,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       }
     },
     {
@@ -483,14 +483,14 @@
       "min_kp_horizon": 5.0,
       "min_kp_overhead": 6.5,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       }
     },
     {
@@ -500,14 +500,14 @@
       "min_kp_horizon": 5.0,
       "min_kp_overhead": 6.5,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       }
     },
     {
@@ -517,14 +517,14 @@
       "min_kp_horizon": 5.0,
       "min_kp_overhead": 6.5,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       }
     },
     {
@@ -534,14 +534,14 @@
       "min_kp_horizon": 5.0,
       "min_kp_overhead": 6.5,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       }
     },
     {
@@ -551,14 +551,14 @@
       "min_kp_horizon": 5.0,
       "min_kp_overhead": 6.5,
       "tonight": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       },
       "next_72h": {
-        "status": "UNLIKELY TONIGHT",
-        "tier": "none",
-        "color": "#64748b"
+        "status": "SLIGHT CHANCE (DARK SKIES)",
+        "tier": "low",
+        "color": "#f5be36"
       }
     },
     {
