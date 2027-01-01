@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T16:30:01Z",
+  "generated_utc": "2027-01-01T17:00:01Z",
   "source": "NOAA Space Weather Prediction Center (SWPC)",
   "current": {
     "kp": 2.0,
@@ -17,12 +17,12 @@
       "G": 0
     },
     "solar_wind": {
-      "speed_km_s": 557.3,
-      "density_p_cm3": 1.31,
-      "bt_nt": 4.89,
-      "bz_nt": 1.31,
-      "bz_orientation": "NORTHWARD (Quiet)",
-      "time_utc": "2027-01-01T16:27:00"
+      "speed_km_s": 542.1,
+      "density_p_cm3": 1.03,
+      "bt_nt": 4.13,
+      "bz_nt": -1.75,
+      "bz_orientation": "SLIGHT SOUTH",
+      "time_utc": "2027-01-01T16:57:00"
     }
   },
   "drone_gps_risk": {
@@ -257,6 +257,12 @@
   ],
   "alerts": [
     {
+      "product_id": "K04W",
+      "issued_utc": "2027-01-01 16:50:57.897",
+      "headline": "WARNING: Geomagnetic K-index of 4 expected",
+      "message": "Space Weather Message Code: WARK04\nSerial Number: 5482\nIssue Time: 2027 Jan 01 1650 UTC\n\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2027 Jan 01 1650 UTC\nValid To: 2027 Jan 01 2359 UTC\nWarning Conditions: Onset\nComment: \n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
+    },
+    {
       "product_id": "EF3A",
       "issued_utc": "2027-01-01 05:01:35.243",
       "headline": "CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu",
@@ -285,12 +291,6 @@
       "issued_utc": "2026-12-31 12:03:44.800",
       "headline": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
       "message": "Space Weather Message Code: WARK04\nSerial Number: 5479\nIssue Time: 2026 Dec 31 1203 UTC\n\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5478\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 1800 UTC\nWarning Condition: Persistence\n\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
-    },
-    {
-      "product_id": "EF3A",
-      "issued_utc": "2026-12-31 12:00:15.473",
-      "headline": "CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu",
-      "message": "Space Weather Message Code: ALTEF3\nSerial Number: 3797\nIssue Time: 2026 Dec 31 1200 UTC\n\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3796\nBegin Time: 2026 Dec 30 1700 UTC\n\nYesterday Maximum 2MeV Flux: 1184 pfu\nMax time: 2026 Dec 30 1850 UTC"
     }
   ],
   "us_states": [
