@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2027-01-01T21:00:01Z",
+  "generated_utc": "2027-01-01T21:30:01Z",
   "source": "NOAA Space Weather Prediction Center (SWPC)",
   "current": {
-    "kp": 3.33,
-    "kp_time_utc": "2027-01-01T15:00:00",
+    "kp": 4.0,
+    "kp_time_utc": "2027-01-01T18:00:00",
     "storm": {
-      "code": "QUIET",
-      "label": "Quiet / Unsettled",
-      "color": "#94a3b8"
+      "code": "ACTIVE",
+      "label": "Active Geomagnetic",
+      "color": "#38bdf8"
     },
     "peak_24h_kp": 4.67,
     "peak_72h_kp": 4.67,
@@ -17,12 +17,12 @@
       "G": 0
     },
     "solar_wind": {
-      "speed_km_s": 541.2,
-      "density_p_cm3": 0.1,
-      "bt_nt": 3.89,
-      "bz_nt": -0.88,
-      "bz_orientation": "SLIGHT SOUTH",
-      "time_utc": "2027-01-01T20:56:00"
+      "speed_km_s": 559.6,
+      "density_p_cm3": 0.05,
+      "bt_nt": 5.09,
+      "bz_nt": -3.67,
+      "bz_orientation": "SOUTHWARD (Aurora Favorable)",
+      "time_utc": "2027-01-01T21:26:00"
     }
   },
   "drone_gps_risk": {
@@ -32,7 +32,7 @@
   },
   "ham_radio": {
     "summary": "GOOD (Balanced Mid-Band HF 20m/17m)",
-    "f107_flux": 111.0,
+    "f107_flux": 112.0,
     "radio_blackout_scale": "R0"
   },
   "forecast_3day": [
@@ -147,12 +147,6 @@
   ],
   "recent_observed_kp": [
     {
-      "time_tag": "2026-12-30T18:00:00",
-      "kp": 3.33,
-      "observed": "observed",
-      "noaa_scale": null
-    },
-    {
       "time_tag": "2026-12-30T21:00:00",
       "kp": 2.67,
       "observed": "observed",
@@ -241,9 +235,21 @@
       "kp": 3.33,
       "observed": "observed",
       "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-01T18:00:00",
+      "kp": 4.0,
+      "observed": "observed",
+      "noaa_scale": null
     }
   ],
   "alerts": [
+    {
+      "product_id": "K04A",
+      "issued_utc": "2027-01-01 21:03:15.020",
+      "headline": "ALERT: Geomagnetic K-index of 4",
+      "message": "Space Weather Message Code: ALTK04\nSerial Number: 2707\nIssue Time: 2027 Jan 01 2103 UTC\n\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2027 Jan 01 2058 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nComment: \n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
+    },
     {
       "product_id": "K04W",
       "issued_utc": "2027-01-01 16:50:57.897",
@@ -273,12 +279,6 @@
       "issued_utc": "2026-12-31 16:51:24.240",
       "headline": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
       "message": "Space Weather Message Code: WARK04\nSerial Number: 5480\nIssue Time: 2026 Dec 31 1651 UTC\n\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5479\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 2359 UTC\nWarning Condition: Persistence\n\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
-    },
-    {
-      "product_id": "K04W",
-      "issued_utc": "2026-12-31 12:03:44.800",
-      "headline": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
-      "message": "Space Weather Message Code: WARK04\nSerial Number: 5479\nIssue Time: 2026 Dec 31 1203 UTC\n\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5478\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 1800 UTC\nWarning Condition: Persistence\n\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
     }
   ],
   "us_states": [
