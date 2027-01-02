@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T23:30:02Z",
+  "generated_utc": "2027-01-02T00:00:01Z",
   "source": "NOAA Space Weather Prediction Center (SWPC)",
   "current": {
     "kp": 4.0,
@@ -17,12 +17,12 @@
       "G": 0
     },
     "solar_wind": {
-      "speed_km_s": 560.1,
-      "density_p_cm3": 1.41,
-      "bt_nt": 4.42,
-      "bz_nt": -3.05,
+      "speed_km_s": 535.2,
+      "density_p_cm3": 1.18,
+      "bt_nt": 4.7,
+      "bz_nt": -2.48,
       "bz_orientation": "SOUTHWARD (Aurora Favorable)",
-      "time_utc": "2027-01-01T23:25:00"
+      "time_utc": "2027-01-01T23:54:00"
     }
   },
   "drone_gps_risk": {
@@ -50,7 +50,7 @@
     },
     {
       "time_tag": "2027-01-02T03:00:00",
-      "kp": 2.67,
+      "kp": 3.67,
       "observed": "predicted",
       "noaa_scale": null
     },
@@ -62,13 +62,13 @@
     },
     {
       "time_tag": "2027-01-02T09:00:00",
-      "kp": 1.67,
+      "kp": 3.67,
       "observed": "predicted",
       "noaa_scale": null
     },
     {
       "time_tag": "2027-01-02T12:00:00",
-      "kp": 2.33,
+      "kp": 3.0,
       "observed": "predicted",
       "noaa_scale": null
     },
@@ -245,6 +245,12 @@
   ],
   "alerts": [
     {
+      "product_id": "K04W",
+      "issued_utc": "2027-01-01 23:33:56.887",
+      "headline": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
+      "message": "Space Weather Message Code: WARK04\nSerial Number: 5483\nIssue Time: 2027 Jan 01 2333 UTC\n\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5482\nValid From: 2027 Jan 01 1650 UTC\nNow Valid Until: 2027 Jan 02 1200 UTC\nWarning Condition: Persistence\n\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
+    },
+    {
       "product_id": "K04A",
       "issued_utc": "2027-01-01 21:03:15.020",
       "headline": "ALERT: Geomagnetic K-index of 4",
@@ -273,12 +279,6 @@
       "issued_utc": "2026-12-31 18:07:10.077",
       "headline": "ALERT: Geomagnetic K-index of 4",
       "message": "Space Weather Message Code: ALTK04\nSerial Number: 2706\nIssue Time: 2026 Dec 31 1807 UTC\n\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 31 1759 UTC\nSynoptic Period: 1500-1800\nActive Warning: YES\nComment: \n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
-    },
-    {
-      "product_id": "K04W",
-      "issued_utc": "2026-12-31 16:51:24.240",
-      "headline": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
-      "message": "Space Weather Message Code: WARK04\nSerial Number: 5480\nIssue Time: 2026 Dec 31 1651 UTC\n\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5479\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 2359 UTC\nWarning Condition: Persistence\n\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
     }
   ],
   "us_states": [
