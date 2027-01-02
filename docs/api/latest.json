@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-02T05:00:01Z",
+  "generated_utc": "2027-01-02T05:30:01Z",
   "source": "NOAA Space Weather Prediction Center (SWPC)",
   "current": {
     "kp": 3.33,
@@ -17,12 +17,12 @@
       "G": 0
     },
     "solar_wind": {
-      "speed_km_s": 562.5,
-      "density_p_cm3": 0.09,
-      "bt_nt": 5.06,
-      "bz_nt": -1.32,
-      "bz_orientation": "SLIGHT SOUTH",
-      "time_utc": "2027-01-02T04:56:00"
+      "speed_km_s": 524.3,
+      "density_p_cm3": 1.27,
+      "bt_nt": 4.79,
+      "bz_nt": 1.89,
+      "bz_orientation": "NORTHWARD (Quiet)",
+      "time_utc": "2027-01-02T05:25:00"
     }
   },
   "drone_gps_risk": {
@@ -38,7 +38,7 @@
   "forecast_3day": [
     {
       "time_tag": "2027-01-02T03:00:00",
-      "kp": 3.67,
+      "kp": 2.33,
       "observed": "estimated",
       "noaa_scale": null
     },
@@ -80,7 +80,7 @@
     },
     {
       "time_tag": "2027-01-03T00:00:00",
-      "kp": 2.0,
+      "kp": 3.0,
       "observed": "predicted",
       "noaa_scale": null
     },
@@ -122,7 +122,7 @@
     },
     {
       "time_tag": "2027-01-03T21:00:00",
-      "kp": 2.33,
+      "kp": 2.67,
       "observed": "predicted",
       "noaa_scale": null
     },
@@ -281,6 +281,12 @@
   ],
   "alerts": [
     {
+      "product_id": "EF3A",
+      "issued_utc": "2027-01-02 05:00:18.337",
+      "headline": "CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu",
+      "message": "Space Weather Message Code: ALTEF3\nSerial Number: 3799\nIssue Time: 2027 Jan 02 0500 UTC\n\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3798\nBegin Time: 2026 Dec 30 1700 UTC\n\nYesterday Maximum 2MeV Flux: 5940 pfu\nMax time: 2027 Jan 01 1440 UTC"
+    },
+    {
       "product_id": "TIIA",
       "issued_utc": "2027-01-02 02:02:29.270",
       "headline": "ALERT: Type II Radio Emission",
@@ -309,12 +315,6 @@
       "issued_utc": "2027-01-01 16:50:57.897",
       "headline": "WARNING: Geomagnetic K-index of 4 expected",
       "message": "Space Weather Message Code: WARK04\nSerial Number: 5482\nIssue Time: 2027 Jan 01 1650 UTC\n\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2027 Jan 01 1650 UTC\nValid To: 2027 Jan 01 2359 UTC\nWarning Conditions: Onset\nComment: \n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\nInduced Currents - Weak power grid fluctuations can occur.\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska."
-    },
-    {
-      "product_id": "EF3A",
-      "issued_utc": "2027-01-01 05:01:35.243",
-      "headline": "CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu",
-      "message": "Space Weather Message Code: ALTEF3\nSerial Number: 3798\nIssue Time: 2027 Jan 01 0501 UTC\n\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3797\nBegin Time: 2026 Dec 30 1700 UTC\n\nYesterday Maximum 2MeV Flux: 5431 pfu\nMax time: 2026 Dec 31 1610 UTC"
     }
   ],
   "us_states": [
