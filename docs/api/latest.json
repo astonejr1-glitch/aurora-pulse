@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2027-01-02T06:00:01Z",
+  "generated_utc": "2027-01-02T06:30:01Z",
   "source": "NOAA Space Weather Prediction Center (SWPC)",
   "current": {
-    "kp": 3.33,
-    "kp_time_utc": "2027-01-02T00:00:00",
+    "kp": 2.0,
+    "kp_time_utc": "2027-01-02T03:00:00",
     "storm": {
       "code": "QUIET",
       "label": "Quiet / Unsettled",
@@ -17,12 +17,12 @@
       "G": 0
     },
     "solar_wind": {
-      "speed_km_s": 523.8,
+      "speed_km_s": 519.8,
       "density_p_cm3": 1.07,
-      "bt_nt": 3.87,
-      "bz_nt": -0.92,
-      "bz_orientation": "SLIGHT SOUTH",
-      "time_utc": "2027-01-02T05:55:00"
+      "bt_nt": 4.88,
+      "bz_nt": 1.6,
+      "bz_orientation": "NORTHWARD (Quiet)",
+      "time_utc": "2027-01-02T06:25:00"
     }
   },
   "drone_gps_risk": {
@@ -177,12 +177,6 @@
   ],
   "recent_observed_kp": [
     {
-      "time_tag": "2026-12-31T03:00:00",
-      "kp": 3.33,
-      "observed": "observed",
-      "noaa_scale": null
-    },
-    {
       "time_tag": "2026-12-31T06:00:00",
       "kp": 2.33,
       "observed": "observed",
@@ -269,6 +263,12 @@
     {
       "time_tag": "2027-01-02T00:00:00",
       "kp": 3.33,
+      "observed": "observed",
+      "noaa_scale": null
+    },
+    {
+      "time_tag": "2027-01-02T03:00:00",
+      "kp": 2.0,
       "observed": "observed",
       "noaa_scale": null
     }
