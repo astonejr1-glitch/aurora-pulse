@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-02T11:30:01Z",
+  "generated_utc": "2027-01-02T12:00:01Z",
   "source": "NOAA Space Weather Prediction Center (SWPC)",
   "current": {
     "kp": 2.0,
@@ -9,20 +9,20 @@
       "label": "Quiet / Unsettled",
       "color": "#94a3b8"
     },
-    "peak_24h_kp": 3.67,
-    "peak_72h_kp": 3.67,
+    "peak_24h_kp": 3.0,
+    "peak_72h_kp": 3.0,
     "scales": {
       "R": 0,
       "S": 0,
       "G": 0
     },
     "solar_wind": {
-      "speed_km_s": 540.3,
-      "density_p_cm3": 0.4,
-      "bt_nt": 4.87,
-      "bz_nt": -3.4,
-      "bz_orientation": "SOUTHWARD (Aurora Favorable)",
-      "time_utc": "2027-01-02T11:26:00"
+      "speed_km_s": 522.0,
+      "density_p_cm3": 1.26,
+      "bt_nt": 4.81,
+      "bz_nt": -0.71,
+      "bz_orientation": "SLIGHT SOUTH",
+      "time_utc": "2027-01-02T11:55:00"
     }
   },
   "drone_gps_risk": {
@@ -36,12 +36,6 @@
     "radio_blackout_scale": "R0"
   },
   "forecast_3day": [
-    {
-      "time_tag": "2027-01-02T09:00:00",
-      "kp": 3.67,
-      "observed": "estimated",
-      "noaa_scale": null
-    },
     {
       "time_tag": "2027-01-02T12:00:00",
       "kp": 2.67,
@@ -330,14 +324,14 @@
       "min_kp_horizon": 4.0,
       "min_kp_overhead": 5.5,
       "tonight": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
       },
       "next_72h": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
       }
     },
     {
@@ -347,14 +341,14 @@
       "min_kp_horizon": 4.0,
       "min_kp_overhead": 5.5,
       "tonight": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
       },
       "next_72h": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
       }
     },
     {
@@ -364,14 +358,14 @@
       "min_kp_horizon": 4.0,
       "min_kp_overhead": 5.5,
       "tonight": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
       },
       "next_72h": {
-        "status": "SLIGHT CHANCE (DARK SKIES)",
-        "tier": "low",
-        "color": "#f5be36"
+        "status": "UNLIKELY TONIGHT",
+        "tier": "none",
+        "color": "#64748b"
       }
     },
     {
